@@ -16,19 +16,21 @@ import { home, person, social } from "./content";
 // IMPORTANT: Replace with your own domain address - it's used for SEO in meta tags and schema
 const baseURL: string = "https://demo.magic-portfolio.com";
 
-const routes: RoutesConfig = {
+const routes = {
   "/": true,
   "/about": true,
   "/work": true,
-  "/blog": true,
-  "/gallery": true,
+  "/blog": false,
+  "/gallery": false,
 };
 
-const display: DisplayConfig = {
-  location: true,
-  time: true,
+
+const display = {
+  location: false,
+  time: false,
   themeSwitcher: true,
 };
+
 
 // Enable password protection on selected routes
 // Set password in the .env file, refer to .env.example

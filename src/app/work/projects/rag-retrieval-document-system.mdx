@@ -1,0 +1,45 @@
+---
+title: "AI  Document  System -RAG"
+publishedAt: "2026-05-01"
+summary: "Built and evaluated a multi-document RAG system that generated citation-grounded answers and rejected unsupported queries using retrieval and response validation."
+image: "/images/projects/document-intelligence/cover.jpg"
+team:
+  - name: "Sri Varshitha Pasala"
+    role: "Generative AI & Backend Development"
+---
+
+## Overview
+
+Developed a multi-document question-answering system using Retrieval-Augmented Generation and LangGraph.
+
+The system processes uploaded documents, retrieves relevant context from a vector database, generates grounded responses, and provides citations to the supporting document content.
+
+## Key Contributions
+
+- Built a document-processing pipeline for text extraction, chunking, embedding generation, and vector storage.
+- Implemented semantic retrieval to identify relevant document sections for each user query.
+- Used LangGraph to manage retrieval, answer generation, response validation, and unsupported-query handling.
+- Generated citation-grounded answers across 100+ evaluation queries.
+- Experimented with retrieval optimization, prompt constraints, groundedness checks, and response validation to reduce hallucinations.
+- Added unsupported-query rejection to prevent the system from answering when sufficient document evidence was unavailable.
+
+## Evaluation Results
+
+- Achieved 92% answer faithfulness across the evaluated query set.
+- Achieved 89% unsupported-query rejection accuracy.
+- Evaluated the system using 100+ supported and unsupported test queries.
+- Reviewed citation accuracy, retrieval relevance, groundedness, and answer completeness.
+
+## System Workflow
+
+1. Upload and process one or more documents.
+2. Extract and divide document content into smaller chunks.
+3. Generate embeddings and store them in a vector database.
+4. Retrieve the most relevant chunks for the user query.
+5. Generate an answer using only the retrieved context.
+6. Validate the response for groundedness and citation support.
+7. Return the answer or reject the query when sufficient evidence is unavailable.
+
+## Tools Used
+
+Python, RAG, LangGraph, LangChain, Vector Database, Large Language Models
