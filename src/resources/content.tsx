@@ -165,6 +165,23 @@ const about: About = {
         ],
         images: [],
       },
+      {
+        company: "Fluentgrid Private Limited",
+        timeframe: "Aug 2023 - Nov 2023",
+        role: "Software Development Intern",
+        achievements: [
+          <>
+            Developed and integrated RESTful APIs using Java and Spring Boot for a Student Management System.
+          </>,
+          <>
+            Implemented backend services supporting student data management, record retrieval, and business workflows.
+          </>,
+          <>
+            Collaborated on API development, testing, and integration to ensure reliable communication between system components.
+          </>,
+        ],
+        images: [],
+      },
     ],
   },
 
